@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "964648621310",
+    "firebase_url": "https://cat-feeder-esp32-default-rtdb.firebaseio.com",
+    "project_id": "cat-feeder-esp32",
+    "storage_bucket": "cat-feeder-esp32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964648621310:android:ecd7e278e733bf94e681af",
+        "android_client_info": {
+          "package_name": "com.example.cat_feeder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZBfcvK57MTylu1rR-yetXi5it6aXeb1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
