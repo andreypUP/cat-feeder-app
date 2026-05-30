@@ -50,6 +50,12 @@ import 'package:cat_feeder/features/feeder/domain/usecases/watch_history.dart'
     as _i997;
 import 'package:cat_feeder/features/feeder/domain/usecases/watch_schedules.dart'
     as _i135;
+import 'package:cat_feeder/features/feeder/presentation/bloc/feed_control/feed_control_bloc.dart'
+    as _i757;
+import 'package:cat_feeder/features/feeder/presentation/bloc/history/history_bloc.dart'
+    as _i819;
+import 'package:cat_feeder/features/feeder/presentation/bloc/schedule/schedule_bloc.dart'
+    as _i962;
 import 'package:firebase_auth/firebase_auth.dart' as _i59;
 import 'package:firebase_database/firebase_database.dart' as _i345;
 import 'package:flutter_secure_storage/flutter_secure_storage.dart' as _i558;
@@ -112,11 +118,25 @@ extension GetItInjectableX on _i174.GetIt {
     gh.factory<_i135.WatchSchedules>(
       () => _i135.WatchSchedules(gh<_i921.FeederRepository>()),
     );
+    gh.factory<_i962.ScheduleBloc>(
+      () => _i962.ScheduleBloc(
+        gh<_i135.WatchSchedules>(),
+        gh<_i635.AddSchedule>(),
+        gh<_i1014.ToggleSchedule>(),
+        gh<_i919.DeleteSchedule>(),
+      ),
+    );
     gh.factory<_i659.SignIn>(() => _i659.SignIn(gh<_i0.AuthRepository>()));
     gh.factory<_i669.SignOut>(() => _i669.SignOut(gh<_i0.AuthRepository>()));
     gh.factory<_i878.SignUp>(() => _i878.SignUp(gh<_i0.AuthRepository>()));
     gh.factory<_i816.WatchAuthState>(
       () => _i816.WatchAuthState(gh<_i0.AuthRepository>()),
+    );
+    gh.factory<_i819.HistoryBloc>(
+      () => _i819.HistoryBloc(gh<_i997.WatchHistory>()),
+    );
+    gh.factory<_i757.FeedControlBloc>(
+      () => _i757.FeedControlBloc(gh<_i616.FeedNow>()),
     );
     gh.singleton<_i157.AuthBloc>(
       () => _i157.AuthBloc(

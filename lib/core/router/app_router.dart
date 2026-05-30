@@ -4,7 +4,7 @@ import 'package:cat_feeder/features/auth/presentation/bloc/auth_bloc.dart';
 import 'package:cat_feeder/features/auth/presentation/bloc/auth_state.dart';
 import 'package:cat_feeder/features/auth/presentation/pages/login_page.dart';
 import 'package:cat_feeder/features/auth/presentation/pages/register_page.dart';
-import 'package:cat_feeder/legacy_home.dart';
+import 'package:cat_feeder/features/feeder/presentation/pages/home_page.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
@@ -37,16 +37,9 @@ GoRouter createRouter(AuthBloc authBloc) {
       return null;
     },
     routes: [
-      GoRoute(path: '/', builder: (_, __) => const HomeScreenPlaceholder()),
+      GoRoute(path: '/', builder: (_, __) => const HomePage()),
       GoRoute(path: '/login', builder: (_, __) => const LoginPage()),
       GoRoute(path: '/register', builder: (_, __) => const RegisterPage()),
     ],
   );
-}
-
-/// Temporary: routes to the legacy home until Phase 3 replaces it.
-class HomeScreenPlaceholder extends StatelessWidget {
-  const HomeScreenPlaceholder({super.key});
-  @override
-  Widget build(BuildContext context) => const CatFeederHome();
 }
