@@ -9,5 +9,5 @@ final GetIt sl = GetIt.instance;
 Future<void> configureDependencies(AppConfig config) async {
   // AppConfig comes from runtime .env, so register before generated init.
   sl.registerSingleton<AppConfig>(config);
-  sl.init();
+  sl.init(environment: config.dataSource);
 }
