@@ -84,6 +84,7 @@ flutter:
   assets:
     - .env.dev
     - .env.prod
+    - .env.fake
 
   # To add assets to your application, add an assets section, like this:
   # assets:
