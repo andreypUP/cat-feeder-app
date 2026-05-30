@@ -39,7 +39,6 @@ dependencies:
   go_router: ^16.3.0
   flutter_bloc: ^9.1.1
   json_annotation: ^4.9.0
-  flutter_lints: ^5.0.0
   build_runner: ^2.10.1
   json_serializable: ^6.11.1
   firebase_core: ^4.2.1
@@ -67,6 +66,12 @@ dev_dependencies:
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
+
+# flutter_gen: asset-class codegen is unused here, and the dotted .env.* asset
+# names collide on a single generated identifier — disable it.
+flutter_gen:
+  assets:
+    enabled: false
 
 # The following section is specific to Flutter packages.
 flutter:
