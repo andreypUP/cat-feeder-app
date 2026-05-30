@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "cat_feeder": {
+      ".read": true,
+      ".write": "auth != null"
+    }
+  }
+}
